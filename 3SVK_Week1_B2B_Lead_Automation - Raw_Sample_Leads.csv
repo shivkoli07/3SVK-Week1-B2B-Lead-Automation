@@ -1,0 +1,21 @@
+Lead_ID,Company_Name,Contact_Name,Email,Website,Organization_Type,Team_Size,Automation_Readiness,Source
+L001,EduNova Labs,Sample Contact 01,contact@edunova.test,https://edunova.test,EdTech,45,High,Synthetic
+L002,TechBridge Solutions,Sample Contact 02,info@techbridge.test,https://techbridge.test,SaaS,80,High,Synthetic
+L003,LearnSphere,Sample Contact 03,hello@learnsphere.test,https://learnsphere.test,EdTech,25,Medium,Synthetic
+L004,FutureSkills Hub,Sample Contact 04,team@futureskills.test,https://futureskills.test,Training,60,High,Synthetic
+L005,CloudMatrix,Sample Contact 05,contact@cloudmatrix.test,https://cloudmatrix.test,SaaS,120,High,Synthetic
+L006,CampusConnect,Sample Contact 06,info@campusconnect.test,https://campusconnect.test,College,200,Medium,Synthetic
+L007,SkillForge,Sample Contact 07,hello@skillforge.test,https://skillforge.test,Training,35,Medium,Synthetic
+L008,DataNest,Sample Contact 08,info@datanest.test,https://datanest.test,MSME,15,Low,Synthetic
+L009,EduNova Labs,Sample Contact 09,partnerships@edunova.test,https://edunova.test,EdTech,45,High,Synthetic
+L010,Different Tech Company,Sample Contact 10,info@techbridge.test,https://differenttech.test,SaaS,30,Medium,Synthetic
+L011,InvalidMail Solutions,Sample Contact 11,invalid-email,https://invalidmail.test,MSME,20,Low,Synthetic
+L012,,Sample Contact 12,contact@missingcompany.test,https://missingcompany.test,SaaS,25,Medium,Synthetic
+L013,NoEmail Technologies,Sample Contact 13,,https://noemail.test,MSME,10,Low,Synthetic
+L014,LocalBiz Services,Sample Contact 14,localbiz@gmail.com,https://localbiz.test,MSME,12,Medium,Synthetic
+L015,BRIGHT FUTURE ACADEMY,Sample Contact 15,ADMIN@BRIGHTFUTURE.TEST,https://brightfuture.test,College,150,High,Synthetic
+L016,AutoFlow Systems,Sample Contact 16,contact@autoflow.test,,SaaS,55,High,Synthetic
+L017,WorkshopPro,Sample Contact 17,info@workshoppro.test,https://workshoppro.test,Training,70,High,Synthetic
+L018,GreenCampus Initiative,Sample Contact 18,team@greencampus.test,https://greencampus.test,College,90,Medium,Synthetic
+L019,workshoppro,Sample Contact 19,support@workshoppro.test,https://workshoppro.test,Training,70,High,Synthetic
+L020,CommunityTech,Sample Contact 20,communitytech@gmail.com,,MSME,8,Low,Synthetic
